@@ -5,6 +5,8 @@ using UnityEngine;
 public class PlayerControler : MonoBehaviour
 {
     private CharacterController controller;
+    public int vida;
+    
     private Animator anim;
 
     [Header("Player Configurations")] 
