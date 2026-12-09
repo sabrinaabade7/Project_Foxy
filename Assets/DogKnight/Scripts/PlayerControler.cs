@@ -5,13 +5,13 @@ using UnityEngine;
 public class PlayerControler : MonoBehaviour
 {
     private CharacterController controller;
-    public int vida;
-    
     private Animator anim;
 
     [Header("Player Configurations")] 
     [SerializeField] private float movementSpeed;
 
+    public int vidaPlayer;
+    
     [Header("Cameras")] 
     
     private Vector3 direction;
@@ -42,11 +42,15 @@ public class PlayerControler : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-
         Inputs();
         Movecharacter();
         UpdateAnimator();
-
+        
+        if (vidaPlayer <= 0)
+        {
+            Debug.Log("GameOver");
+        }
+ 
     }
 
     private void UpdateAnimator()
@@ -112,5 +116,6 @@ private void OnDrawGizmosSelected()
             Gizmos.DrawWireSphere(hitbox.position, hitRange);
         }
     }
+
 }
 

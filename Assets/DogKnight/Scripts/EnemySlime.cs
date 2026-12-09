@@ -7,6 +7,10 @@ public class EnemySlime : MonoBehaviour
     private GameManager gameManager;
     private Animator anim;
 
+    public int damage;
+    public GameObject Player;
+    
+
     [SerializeField] private int hp;
     private bool isDie;
 
@@ -146,6 +150,14 @@ public class EnemySlime : MonoBehaviour
         else
         {
             ChangeState(EnemyState.PATROL);
+        }
+    }
+
+    public void onTriggerEnter(Collider other)
+    {
+        if (other.tag == "Player") ;
+        {
+            Player.GetComponent > PlayerControler(vidaPlayer)
         }
     }
 }
