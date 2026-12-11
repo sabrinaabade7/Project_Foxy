@@ -6,6 +6,7 @@ TagManager:
   tags:
   - CamTrigger
   - Grama
+  - Inimigo
   layers:
   - Default
   - TransparentFX

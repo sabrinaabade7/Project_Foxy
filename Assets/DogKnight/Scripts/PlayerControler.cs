@@ -9,8 +9,6 @@ public class PlayerControler : MonoBehaviour
 
     [Header("Player Configurations")] 
     [SerializeField] private float movementSpeed;
-
-    public int vidaPlayer;
     
     [Header("Cameras")] 
     
@@ -46,11 +44,6 @@ public class PlayerControler : MonoBehaviour
         Movecharacter();
         UpdateAnimator();
         
-        if (vidaPlayer <= 0)
-        {
-            Debug.Log("GameOver");
-        }
- 
     }
 
     private void UpdateAnimator()

@@ -153,11 +153,4 @@ public class EnemySlime : MonoBehaviour
         }
     }
 
-    public void onTriggerEnter(Collider other)
-    {
-        if (other.tag == "Player") ;
-        {
-            Player.GetComponent > PlayerControler(vidaPlayer)
-        }
-    }
 }
